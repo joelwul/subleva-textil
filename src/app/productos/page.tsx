@@ -17,22 +17,22 @@ export default function Page() {
           <section className="product-line-detail product-line-revuelo">
             <div className="product-line-image">
               <img src="/images/subleva/products/revuelo-principal.jpg" alt="Productos Revuelo confeccionados con materiales reutilizados" />
-              <span>80 %<small>DE MATERIALES<br />REUTILIZADOS</small></span>
+              
             </div>
             <div className="product-line-copy">
-              <p className="eyebrow">REVUELO · SUPRARRECICLAJE</p>
-              <h2 className="product-line-title"><img src="/brand/revuelo-logo.png" alt="" />Revuelo</h2>
+              
+              <h2 className="product-line-title"><img src="/brand/revuelo-logo.png" alt="Revuelo" /></h2>
               <p>Nuestra línea de indumentaria y accesorios elaborada con más de un 80 % de materiales reutilizados. Diseñamos prendas duraderas a partir de procesos de suprarreciclaje y producción cooperativa.</p>
             </div>
           </section>
           <section className="product-line-detail product-line-maqui">
             <div className="product-line-image">
               <img src="/images/subleva/products/maqui-principal.jpg" alt="Productos Maqui de algodón teñido con tintes naturales" />
-              <span>MAQUI<small>PROCESOS<br />ARTESANALES</small></span>
+              
             </div>
             <div className="product-line-copy">
-              <p className="eyebrow">MAQUI · CERO DESPERDICIO</p>
-              <h2 className="product-line-title"><img src="/brand/maqui-logo.png" alt="" />Maqui</h2>
+              
+              <h2 className="product-line-title"><img src="/brand/maqui-logo.png" alt="Maqui" /></h2>
               <p>Nuestra línea de accesorios de cero desperdicio en algodón teñido con tintes naturales mediante procesos artesanales respetuosos del ambiente.</p>
             </div>
           </section>
