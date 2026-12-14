@@ -949,3 +949,5 @@ body{font-family:Montserrat,Arial,Helvetica,sans-serif}
 .textile-guard{animation:none!important;transition:none!important;mask-repeat:no-repeat!important;-webkit-mask-repeat:no-repeat!important;mask-size:100% 100%!important;-webkit-mask-size:100% 100%!important}.guard-hero{animation:none!important}
 .workshop-stitch path{transition:none!important;stroke-dasharray:none!important}.workshop-flyer:hover .workshop-stitch path{stroke-dashoffset:0!important}
 @media(max-width:760px){.story-section{grid-template-columns:1fr}.story-image,.story-copy{grid-column:1;grid-row:auto}}
+
+.cowork-facts,.cowork-facts>div{border:0!important}.cowork-facts>div strong{display:block;font-size:clamp(1.25rem,2.2vw,2rem)!important;line-height:1.15!important}.cowork-facts>div strong:first-of-type{margin-bottom:.35em}.product-line-title img{width:min(100%,280px)!important;height:auto!important;max-height:140px;object-fit:contain;object-position:left center}
